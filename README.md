@@ -1,4 +1,7 @@
-<h1>Introduction</h1>
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [iOS app development](https://www.intuz.com/ios-development)
+and [mobile app development](https://www.intuz.com/custom-app-development).
+<br><br>
 INTUZ is presenting an interesting Custom Tobar navigation Control to integrate inside your native iOS-based application. 
 Tobar is a simple component, which lets you to implement in place of navigation bar which is fully customisation where you can set gradient back ground color with left button view and right button view. 
 
